@@ -4,7 +4,7 @@ A single-page interactive web experience built with HTML, CSS, SVG, and JavaScri
 
 ## Live Demo
 - **Entry File:** `index.html`
-- **Live Site:** [Paste your GitHub Pages link here]
+- **Live Site:** https://khayward-ship-it.github.io/DIDA-265-Television-Website-/
 
 ## Features
 - **Draggable Remote Control:** SVG remote is click and draggable anywhere on the viewport 
